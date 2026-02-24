@@ -1,0 +1,301 @@
+Brand,Product,Category,Price (€),Units_Sold,Revenue (€),Gender,Season,Country,Month
+Dior,J'adore,Eau de Toilette,240,8,1920,Male,Autumn,UAE,June
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,336,14,4704,Male,Autumn,UAE,April
+L'Oréal Luxe,Prada Paradoxe,Elixir,221,21,4641,Male,Spring,Italy,July
+Loewe,Loewe Solo,Eau de Toilette,223,13,2899,Female,Summer,USA,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,148,3,444,Unisex,Autumn,Italy,December
+Dior,Dior Homme Intense,Eau de Toilette,291,4,1164,Unisex,Autumn,France,January
+Loewe,Loewe Solo,Elixir,151,30,4530,Male,Autumn,UK,July
+L'Oréal Luxe,YSL Libre,Elixir,348,10,3480,Female,Winter,Spain,December
+Loewe,Loewe Esencia,Elixir,203,17,3451,Female,Autumn,Germany,February
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,123,13,1599,Female,Autumn,Germany,July
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,326,20,6520,Female,Summer,Germany,May
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,298,29,8642,Female,Summer,UK,May
+L'Oréal Luxe,YSL Libre,Elixir,345,27,9315,Female,Autumn,Germany,June
+Dior,Miss Dior,Parfum,310,2,620,Male,Spring,USA,September
+Dior,J'adore,Eau de Parfum,103,25,2575,Female,Spring,Spain,October
+Dior,Sauvage,Parfum,213,17,3621,Unisex,Autumn,UK,March
+Loewe,Loewe Esencia,Eau de Toilette,256,13,3328,Unisex,Summer,Italy,July
+Loewe,Loewe 7,Parfum,108,26,2808,Female,Winter,Spain,November
+Loewe,Loewe Solo,Parfum,185,22,4070,Female,Summer,Italy,July
+Dior,Miss Dior,Eau de Parfum,138,23,3174,Unisex,Autumn,UAE,October
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,123,15,1845,Male,Spring,USA,December
+Loewe,Loewe Solo,Eau de Toilette,186,9,1674,Female,Autumn,Spain,December
+Dior,Sauvage,Eau de Toilette,129,30,3870,Unisex,Summer,Germany,May
+Loewe,Loewe 001 Woman,Eau de Toilette,194,24,4656,Female,Autumn,UAE,February
+Dior,Sauvage,Eau de Toilette,286,21,6006,Female,Winter,USA,January
+Dior,J'adore,Eau de Parfum,111,24,2664,Male,Autumn,Germany,November
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,111,11,1221,Female,Spring,France,April
+Dior,Sauvage,Eau de Parfum,260,17,4420,Unisex,Summer,France,September
+Loewe,Loewe 001 Woman,Elixir,139,23,3197,Male,Autumn,USA,September
+Loewe,Loewe 001 Woman,Eau de Parfum,120,24,2880,Female,Autumn,Germany,June
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,305,27,8235,Female,Spring,UAE,September
+Loewe,Loewe Solo,Parfum,175,28,4900,Male,Summer,Spain,January
+Loewe,Loewe Esencia,Eau de Toilette,173,2,346,Female,Spring,Spain,July
+Dior,Miss Dior,Parfum,194,12,2328,Female,Summer,UK,June
+Loewe,Loewe Solo,Eau de Parfum,325,29,9425,Unisex,Autumn,UAE,July
+Dior,J'adore,Eau de Parfum,275,21,5775,Unisex,Winter,Spain,October
+Dior,J'adore,Parfum,298,6,1788,Female,Spring,UAE,March
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,322,18,5796,Female,Autumn,Italy,October
+Dior,Miss Dior,Eau de Parfum,175,2,350,Female,Autumn,France,March
+L'Oréal Luxe,YSL Libre,Eau de Toilette,267,9,2403,Female,Autumn,UAE,December
+Loewe,Loewe Esencia,Eau de Toilette,254,19,4826,Unisex,Autumn,Italy,March
+Loewe,Loewe Esencia,Elixir,349,4,1396,Female,Winter,Italy,May
+Loewe,Loewe Solo,Elixir,117,21,2457,Unisex,Summer,UAE,April
+Loewe,Loewe Esencia,Eau de Toilette,317,20,6340,Female,Summer,Italy,July
+Dior,Sauvage,Parfum,144,2,288,Female,Spring,Germany,September
+Dior,J'adore,Parfum,303,17,5151,Female,Summer,UK,June
+Dior,J'adore,Eau de Parfum,192,26,4992,Male,Spring,Spain,April
+Dior,Miss Dior,Parfum,202,26,5252,Female,Autumn,Spain,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,271,4,1084,Unisex,Spring,Italy,May
+Loewe,Loewe 001 Woman,Parfum,318,30,9540,Female,Winter,UK,January
+Loewe,Loewe Esencia,Parfum,253,2,506,Male,Winter,France,April
+Dior,J'adore,Parfum,222,28,6216,Unisex,Winter,Italy,February
+Dior,Miss Dior,Eau de Toilette,156,17,2652,Male,Spring,Germany,March
+Dior,Miss Dior,Elixir,230,6,1380,Male,Spring,Spain,September
+Dior,Sauvage,Eau de Toilette,266,12,3192,Female,Spring,UAE,April
+Dior,Miss Dior,Eau de Toilette,325,3,975,Unisex,Autumn,Germany,April
+Dior,Miss Dior,Elixir,240,27,6480,Female,Summer,UAE,May
+Dior,Dior Homme Intense,Eau de Parfum,144,12,1728,Unisex,Spring,UAE,December
+Dior,Sauvage,Eau de Parfum,236,30,7080,Female,Autumn,Spain,September
+Loewe,Loewe Solo,Eau de Toilette,164,9,1476,Female,Autumn,UK,August
+Dior,J'adore,Elixir,318,18,5724,Unisex,Autumn,UAE,February
+Dior,J'adore,Eau de Toilette,254,18,4572,Female,Autumn,Germany,November
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,142,14,1988,Unisex,Spring,USA,February
+L'Oréal Luxe,YSL Libre,Parfum,199,10,1990,Female,Summer,France,March
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,201,8,1608,Male,Winter,UAE,May
+Loewe,Loewe 7,Elixir,206,12,2472,Female,Autumn,Spain,August
+Dior,Sauvage,Eau de Toilette,150,21,3150,Unisex,Summer,USA,June
+Dior,Miss Dior,Elixir,162,27,4374,Unisex,Spring,UK,February
+Loewe,Loewe Solo,Eau de Toilette,234,21,4914,Male,Winter,Italy,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,206,7,1442,Male,Autumn,Germany,January
+L'Oréal Luxe,YSL Libre,Elixir,96,6,576,Unisex,Winter,France,January
+L'Oréal Luxe,YSL Libre,Parfum,156,2,312,Male,Spring,UK,September
+Loewe,Loewe Solo,Eau de Parfum,100,4,400,Female,Spring,Spain,October
+Loewe,Loewe Solo,Eau de Toilette,242,23,5566,Male,Summer,UAE,September
+Loewe,Loewe 7,Eau de Toilette,122,10,1220,Unisex,Spring,Spain,October
+Loewe,Loewe Solo,Eau de Parfum,202,17,3434,Female,Spring,Germany,November
+Loewe,Loewe 7,Parfum,222,21,4662,Unisex,Spring,USA,September
+L'Oréal Luxe,YSL Libre,Parfum,130,12,1560,Unisex,Summer,Spain,August
+L'Oréal Luxe,YSL Libre,Parfum,159,15,2385,Unisex,Winter,Spain,June
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,182,20,3640,Male,Summer,USA,April
+L'Oréal Luxe,YSL Libre,Parfum,118,12,1416,Male,Spring,Italy,August
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,291,23,6693,Male,Winter,UK,July
+L'Oréal Luxe,Prada Paradoxe,Parfum,117,29,3393,Female,Spring,UAE,April
+Loewe,Loewe 7,Elixir,175,28,4900,Female,Winter,UK,October
+Loewe,Loewe Esencia,Parfum,191,7,1337,Male,Winter,Spain,July
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,305,15,4575,Female,Spring,UK,May
+Loewe,Loewe 7,Elixir,115,2,230,Female,Summer,Spain,October
+Loewe,Loewe 001 Woman,Eau de Toilette,110,24,2640,Female,Spring,Spain,May
+L'Oréal Luxe,Giorgio Armani My Way,Eau de Toilette,192,2,384,Unisex,Summer,UK,December
+Dior,J'adore,Elixir,235,16,3760,Female,Summer,USA,April
+Dior,J'adore,Eau de Toilette,316,18,5688,Female,Spring,Spain,March
+Loewe,Loewe Esencia,Eau de Toilette,97,2,194,Male,Summer,Spain,September
+Dior,Dior Homme Intense,Elixir,136,16,2176,Unisex,Autumn,Germany,March
+Loewe,Loewe 7,Elixir,350,20,7000,Female,Autumn,USA,July
+Dior,Sauvage,Eau de Parfum,179,20,3580,Male,Winter,Italy,June
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,349,17,5933,Unisex,Spring,Italy,May
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,124,7,868,Unisex,Winter,Italy,May
+Loewe,Loewe Solo,Parfum,301,19,5719,Female,Winter,Germany,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,350,25,8750,Male,Winter,UK,September
+Dior,Sauvage,Eau de Toilette,109,30,3270,Female,Summer,Italy,September
+Loewe,Loewe Solo,Eau de Parfum,244,28,6832,Unisex,Spring,UK,April
+Loewe,Loewe Solo,Elixir,296,22,6512,Female,Winter,Germany,January
+Dior,Sauvage,Eau de Toilette,114,9,1026,Female,Summer,Germany,May
+Loewe,Loewe 7,Parfum,163,16,2608,Unisex,Winter,France,March
+Dior,Miss Dior,Parfum,173,3,519,Female,Autumn,Spain,July
+Loewe,Loewe Solo,Eau de Toilette,163,22,3586,Female,Summer,USA,November
+L'Oréal Luxe,YSL Libre,Elixir,109,22,2398,Unisex,Autumn,UK,November
+L'Oréal Luxe,YSL Libre,Parfum,153,2,306,Unisex,Spring,France,September
+Dior,Sauvage,Eau de Parfum,262,12,3144,Female,Autumn,Spain,May
+Dior,Miss Dior,Eau de Toilette,204,10,2040,Unisex,Summer,Germany,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,181,26,4706,Female,Spring,Italy,May
+Dior,Sauvage,Eau de Toilette,317,12,3804,Male,Autumn,USA,October
+Loewe,Loewe Esencia,Elixir,326,4,1304,Male,Spring,UAE,March
+Dior,J'adore,Eau de Parfum,138,22,3036,Male,Winter,Italy,October
+Dior,Sauvage,Eau de Parfum,259,9,2331,Female,Autumn,Spain,March
+Loewe,Loewe Esencia,Eau de Toilette,320,16,5120,Male,Spring,Italy,July
+L'Oréal Luxe,Prada Paradoxe,Eau de Toilette,131,27,3537,Female,Spring,Italy,June
+Loewe,Loewe 7,Elixir,103,18,1854,Male,Autumn,Germany,February
+L'Oréal Luxe,Prada Paradoxe,Eau de Toilette,118,19,2242,Male,Spring,Italy,February
+Loewe,Loewe Esencia,Eau de Parfum,200,27,5400,Unisex,Summer,Germany,April
+Loewe,Loewe 001 Woman,Parfum,287,2,574,Male,Summer,Italy,July
+Dior,J'adore,Eau de Toilette,123,28,3444,Unisex,Winter,France,February
+Loewe,Loewe 7,Eau de Toilette,124,13,1612,Male,Summer,USA,September
+Loewe,Loewe Solo,Elixir,221,30,6630,Female,Summer,Spain,January
+Dior,Miss Dior,Parfum,155,28,4340,Male,Winter,USA,November
+L'Oréal Luxe,Prada Paradoxe,Parfum,294,26,7644,Female,Winter,France,July
+Dior,J'adore,Eau de Parfum,150,12,1800,Male,Winter,UAE,January
+Dior,Sauvage,Eau de Toilette,224,3,672,Unisex,Winter,Italy,May
+Loewe,Loewe 001 Woman,Eau de Toilette,261,18,4698,Unisex,Winter,USA,August
+Loewe,Loewe Esencia,Parfum,280,2,560,Female,Spring,Spain,January
+Dior,Sauvage,Elixir,238,29,6902,Female,Spring,USA,December
+Loewe,Loewe 001 Woman,Eau de Toilette,261,19,4959,Unisex,Winter,France,October
+Dior,Dior Homme Intense,Eau de Parfum,239,14,3346,Female,Summer,France,August
+Dior,Sauvage,Elixir,209,10,2090,Male,Winter,France,December
+L'Oréal Luxe,Prada Paradoxe,Eau de Parfum,336,13,4368,Unisex,Winter,Germany,March
+Dior,Dior Homme Intense,Parfum,349,8,2792,Female,Spring,USA,November
+Dior,Dior Homme Intense,Parfum,151,11,1661,Unisex,Autumn,Germany,June
+Dior,Dior Homme Intense,Eau de Toilette,341,11,3751,Female,Summer,UAE,July
+Loewe,Loewe Esencia,Parfum,169,13,2197,Female,Winter,Italy,January
+Loewe,Loewe Esencia,Parfum,291,10,2910,Unisex,Spring,Spain,February
+Loewe,Loewe Esencia,Parfum,296,29,8584,Male,Spring,UAE,June
+L'Oréal Luxe,Prada Paradoxe,Elixir,154,25,3850,Unisex,Winter,Spain,May
+Loewe,Loewe Esencia,Parfum,136,10,1360,Unisex,Summer,Germany,September
+Dior,Sauvage,Elixir,192,5,960,Unisex,Summer,Germany,July
+Loewe,Loewe 7,Elixir,236,28,6608,Unisex,Winter,USA,July
+Loewe,Loewe 7,Elixir,112,24,2688,Female,Winter,Italy,December
+Dior,J'adore,Parfum,120,18,2160,Male,Summer,UK,February
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,163,11,1793,Male,Spring,Italy,June
+Loewe,Loewe 7,Eau de Parfum,312,30,9360,Female,Autumn,UAE,July
+Dior,Dior Homme Intense,Eau de Parfum,350,19,6650,Female,Winter,France,May
+Dior,J'adore,Elixir,228,19,4332,Unisex,Summer,Spain,August
+L'Oréal Luxe,YSL Libre,Parfum,112,4,448,Unisex,Autumn,Italy,January
+Loewe,Loewe Esencia,Elixir,262,28,7336,Male,Spring,France,October
+Dior,J'adore,Elixir,329,15,4935,Male,Spring,UK,September
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,271,13,3523,Male,Spring,France,July
+L'Oréal Luxe,YSL Libre,Eau de Parfum,192,30,5760,Female,Summer,UK,April
+Dior,Sauvage,Eau de Toilette,157,9,1413,Unisex,Autumn,Italy,June
+Loewe,Loewe 001 Woman,Parfum,128,15,1920,Female,Winter,USA,March
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,113,14,1582,Unisex,Winter,UK,December
+L'Oréal Luxe,YSL Libre,Parfum,326,6,1956,Female,Winter,Spain,June
+L'Oréal Luxe,Prada Paradoxe,Parfum,310,23,7130,Female,Autumn,Spain,January
+Loewe,Loewe 001 Woman,Parfum,163,23,3749,Female,Autumn,UAE,September
+Dior,Miss Dior,Eau de Parfum,249,20,4980,Male,Winter,UAE,November
+Dior,Dior Homme Intense,Elixir,255,10,2550,Male,Autumn,UK,January
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,295,4,1180,Unisex,Autumn,USA,December
+Loewe,Loewe Esencia,Parfum,165,27,4455,Male,Autumn,UK,April
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,117,7,819,Female,Winter,Italy,August
+Dior,J'adore,Parfum,150,7,1050,Female,Spring,UK,October
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,231,27,6237,Male,Summer,France,November
+Loewe,Loewe 001 Woman,Parfum,293,20,5860,Unisex,Winter,UAE,November
+Loewe,Loewe 001 Woman,Eau de Toilette,317,29,9193,Female,Autumn,France,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,231,9,2079,Female,Winter,Germany,December
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,104,17,1768,Male,Spring,Italy,March
+Dior,Dior Homme Intense,Parfum,106,11,1166,Unisex,Summer,UK,June
+Dior,Dior Homme Intense,Eau de Parfum,186,8,1488,Unisex,Autumn,UAE,November
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,124,10,1240,Female,Spring,UK,December
+Loewe,Loewe Solo,Elixir,316,28,8848,Unisex,Autumn,USA,September
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,146,4,584,Female,Summer,France,May
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,124,6,744,Male,Summer,Spain,April
+Dior,Miss Dior,Parfum,252,13,3276,Male,Summer,UAE,June
+Loewe,Loewe 7,Parfum,166,18,2988,Unisex,Summer,USA,October
+Loewe,Loewe 7,Parfum,284,29,8236,Female,Summer,Spain,January
+Loewe,Loewe Solo,Elixir,165,24,3960,Female,Summer,Spain,May
+Loewe,Loewe Solo,Elixir,207,21,4347,Unisex,Autumn,USA,November
+L'Oréal Luxe,YSL Libre,Elixir,99,26,2574,Unisex,Summer,Germany,May
+Loewe,Loewe 001 Woman,Eau de Toilette,265,16,4240,Male,Autumn,Spain,August
+L'Oréal Luxe,Giorgio Armani My Way,Eau de Toilette,122,28,3416,Female,Summer,UAE,May
+Dior,Dior Homme Intense,Eau de Toilette,318,3,954,Female,Autumn,Italy,December
+Loewe,Loewe Esencia,Eau de Toilette,128,19,2432,Female,Summer,France,August
+Dior,J'adore,Parfum,132,23,3036,Unisex,Spring,USA,June
+Loewe,Loewe 7,Eau de Parfum,314,7,2198,Male,Spring,France,November
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,302,4,1208,Female,Autumn,France,August
+Loewe,Loewe Solo,Eau de Parfum,133,8,1064,Unisex,Summer,UK,September
+Loewe,Loewe Solo,Eau de Toilette,98,13,1274,Female,Summer,Germany,January
+L'Oréal Luxe,YSL Libre,Elixir,97,26,2522,Unisex,Summer,UAE,April
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,143,21,3003,Female,Summer,France,August
+Loewe,Loewe 001 Woman,Eau de Parfum,98,21,2058,Male,Spring,Germany,January
+Loewe,Loewe Solo,Parfum,103,24,2472,Unisex,Winter,USA,June
+Loewe,Loewe Solo,Eau de Parfum,316,1,316,Male,Winter,Spain,March
+L'Oréal Luxe,YSL Libre,Elixir,250,30,7500,Female,Winter,Germany,April
+Dior,Dior Homme Intense,Parfum,161,22,3542,Unisex,Winter,France,April
+L'Oréal Luxe,Giorgio Armani My Way,Elixir,282,5,1410,Male,Spring,UAE,June
+Loewe,Loewe Solo,Eau de Parfum,215,4,860,Unisex,Summer,UK,November
+Loewe,Loewe 001 Woman,Elixir,291,20,5820,Male,Autumn,France,January
+Dior,Sauvage,Eau de Toilette,223,13,2899,Female,Spring,UAE,March
+Dior,J'adore,Eau de Parfum,273,1,273,Female,Summer,France,November
+Dior,Miss Dior,Parfum,139,17,2363,Female,Summer,Germany,May
+L'Oréal Luxe,YSL Libre,Eau de Parfum,276,28,7728,Female,Winter,Spain,April
+L'Oréal Luxe,YSL Libre,Parfum,119,2,238,Male,Summer,USA,October
+Loewe,Loewe Esencia,Eau de Parfum,251,22,5522,Male,Spring,Spain,October
+Dior,Dior Homme Intense,Eau de Parfum,172,8,1376,Female,Winter,France,April
+Dior,Miss Dior,Parfum,161,9,1449,Male,Summer,USA,July
+Dior,J'adore,Parfum,204,4,816,Unisex,Autumn,Germany,September
+Dior,Dior Homme Intense,Eau de Toilette,147,10,1470,Unisex,Winter,Spain,May
+Dior,Dior Homme Intense,Parfum,336,26,8736,Female,Spring,Germany,October
+Dior,Miss Dior,Eau de Toilette,152,7,1064,Female,Spring,France,October
+L'Oréal Luxe,YSL Libre,Parfum,274,8,2192,Female,Winter,Italy,April
+L'Oréal Luxe,YSL Libre,Elixir,164,30,4920,Unisex,Winter,Spain,February
+L'Oréal Luxe,Prada Paradoxe,Elixir,179,19,3401,Female,Autumn,USA,April
+Loewe,Loewe Solo,Parfum,228,16,3648,Female,Autumn,USA,February
+Loewe,Loewe 7,Eau de Parfum,264,24,6336,Unisex,Summer,Italy,January
+L'Oréal Luxe,Prada Paradoxe,Parfum,236,21,4956,Unisex,Summer,USA,March
+Loewe,Loewe 001 Woman,Eau de Toilette,205,21,4305,Female,Spring,UAE,August
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,305,23,7015,Female,Autumn,UAE,November
+L'Oréal Luxe,Prada Paradoxe,Parfum,320,4,1280,Male,Winter,UK,November
+Dior,Sauvage,Eau de Toilette,118,14,1652,Male,Winter,Spain,December
+Loewe,Loewe 7,Eau de Toilette,211,28,5908,Female,Summer,Spain,January
+Dior,Sauvage,Eau de Parfum,284,7,1988,Male,Summer,USA,November
+L'Oréal Luxe,Giorgio Armani My Way,Parfum,192,4,768,Female,Autumn,Italy,September
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,198,11,2178,Unisex,Winter,Italy,June
+L'Oréal Luxe,YSL Libre,Eau de Toilette,256,1,256,Unisex,Summer,Germany,September
+Dior,Dior Homme Intense,Eau de Toilette,291,12,3492,Female,Summer,UK,December
+Dior,Sauvage,Eau de Toilette,166,1,166,Unisex,Autumn,Spain,September
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,288,22,6336,Female,Winter,Germany,November
+Dior,Sauvage,Eau de Parfum,192,13,2496,Unisex,Summer,France,July
+Loewe,Loewe Esencia,Elixir,172,8,1376,Female,Spring,USA,March
+Loewe,Loewe 7,Elixir,314,26,8164,Male,Summer,USA,May
+Dior,Miss Dior,Parfum,99,7,693,Unisex,Winter,UK,March
+L'Oréal Luxe,Prada Paradoxe,Elixir,110,20,2200,Unisex,Winter,UAE,June
+L'Oréal Luxe,YSL Libre,Eau de Parfum,303,30,9090,Unisex,Summer,UK,January
+Loewe,Loewe 001 Woman,Eau de Toilette,272,23,6256,Female,Spring,Spain,August
+L'Oréal Luxe,YSL Libre,Eau de Toilette,324,19,6156,Unisex,Spring,France,February
+Dior,J'adore,Elixir,165,25,4125,Female,Summer,Germany,June
+Dior,J'adore,Elixir,229,1,229,Female,Summer,USA,November
+Dior,Dior Homme Intense,Parfum,146,13,1898,Female,Winter,Germany,September
+Loewe,Loewe Esencia,Parfum,313,24,7512,Female,Winter,Spain,December
+L'Oréal Luxe,Giorgio Armani My Way,Eau de Parfum,181,23,4163,Female,Winter,USA,December
+L'Oréal Luxe,Giorgio Armani My Way,Eau de Toilette,250,10,2500,Male,Autumn,Spain,June
+Dior,J'adore,Eau de Toilette,345,13,4485,Male,Autumn,UK,July
+L'Oréal Luxe,Prada Paradoxe,Parfum,193,1,193,Unisex,Spring,USA,October
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,270,25,6750,Female,Autumn,USA,October
+Loewe,Loewe 7,Eau de Toilette,314,9,2826,Female,Autumn,USA,September
+Dior,J'adore,Elixir,177,17,3009,Unisex,Summer,France,August
+Loewe,Loewe Solo,Parfum,310,15,4650,Female,Winter,France,August
+L'Oréal Luxe,Prada Paradoxe,Parfum,97,28,2716,Male,Spring,Spain,July
+Dior,J'adore,Parfum,271,14,3794,Male,Spring,Germany,February
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Toilette,186,16,2976,Male,Summer,Spain,July
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,111,27,2997,Female,Winter,Italy,November
+L'Oréal Luxe,Prada Paradoxe,Parfum,161,3,483,Unisex,Spring,USA,April
+Loewe,Loewe Esencia,Elixir,203,11,2233,Unisex,Winter,France,August
+L'Oréal Luxe,Prada Paradoxe,Elixir,227,12,2724,Male,Winter,USA,November
+Dior,J'adore,Elixir,348,20,6960,Female,Summer,UAE,May
+Loewe,Loewe Solo,Eau de Parfum,263,11,2893,Female,Winter,Italy,February
+Loewe,Loewe Solo,Parfum,344,2,688,Unisex,Summer,Spain,October
+Dior,Miss Dior,Parfum,246,8,1968,Male,Spring,UAE,August
+L'Oréal Luxe,YSL Libre,Elixir,147,3,441,Male,Summer,Spain,May
+Loewe,Loewe Esencia,Parfum,99,14,1386,Male,Autumn,USA,December
+Dior,Sauvage,Elixir,253,27,6831,Unisex,Autumn,UAE,March
+L'Oréal Luxe,YSL Libre,Eau de Parfum,332,17,5644,Male,Spring,Italy,January
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,202,12,2424,Female,Summer,Germany,October
+Dior,Miss Dior,Parfum,228,16,3648,Unisex,Spring,Germany,December
+L'Oréal Luxe,YSL Libre,Elixir,162,7,1134,Female,Spring,Italy,January
+L'Oréal Luxe,Lancôme La Vie Est Belle,Eau de Parfum,335,29,9715,Male,Spring,Spain,January
+Dior,Dior Homme Intense,Eau de Parfum,238,13,3094,Male,Autumn,Spain,February
+Dior,Miss Dior,Eau de Parfum,237,3,711,Unisex,Spring,USA,February
+Loewe,Loewe Esencia,Eau de Parfum,129,14,1806,Male,Winter,Spain,September
+Dior,Sauvage,Eau de Toilette,198,12,2376,Female,Summer,Italy,June
+Dior,Sauvage,Eau de Parfum,175,20,3500,Unisex,Autumn,USA,September
+Dior,Sauvage,Eau de Parfum,222,29,6438,Unisex,Spring,Spain,May
+Dior,Miss Dior,Eau de Parfum,101,7,707,Male,Spring,UK,January
+Dior,Miss Dior,Eau de Toilette,195,7,1365,Male,Autumn,USA,January
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,314,12,3768,Male,Winter,Germany,August
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,323,4,1292,Unisex,Summer,Spain,February
+Dior,Miss Dior,Parfum,162,28,4536,Unisex,Spring,France,April
+L'Oréal Luxe,YSL Libre,Elixir,227,4,908,Male,Spring,Italy,November
+Dior,Miss Dior,Parfum,197,12,2364,Female,Winter,Italy,April
+Dior,Sauvage,Elixir,150,19,2850,Unisex,Winter,UAE,May
+L'Oréal Luxe,Lancôme La Vie Est Belle,Elixir,343,18,6174,Female,Spring,USA,August
+Dior,Sauvage,Elixir,122,16,1952,Unisex,Spring,Germany,June
+L'Oréal Luxe,Lancôme La Vie Est Belle,Parfum,281,11,3091,Female,Spring,Spain,December
+Dior,J'adore,Eau de Parfum,281,10,2810,Female,Winter,Italy,May
+Dior,Dior Homme Intense,Eau de Toilette,307,9,2763,Unisex,Summer,Spain,November
+Dior,J'adore,Elixir,99,5,495,Male,Autumn,Italy,October
+L'Oréal Luxe,Prada Paradoxe,Eau de Parfum,276,15,4140,Female,Autumn,Spain,July
+Dior,Miss Dior,Eau de Toilette,170,10,1700,Male,Autumn,France,January
+Loewe,Loewe 001 Woman,Elixir,135,14,1890,Female,Autumn,UAE,February
+L'Oréal Luxe,Prada Paradoxe,Elixir,190,2,380,Female,Autumn,Italy,March
+L'Oréal Luxe,Giorgio Armani My Way,Eau de Parfum,159,18,2862,Female,Summer,UK,November
+Loewe,Loewe 7,Elixir,247,26,6422,Unisex,Winter,USA,September
+Dior,Sauvage,Eau de Parfum,108,4,432,Unisex,Summer,USA,November

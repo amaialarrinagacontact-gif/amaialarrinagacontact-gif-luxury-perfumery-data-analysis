@@ -1,0 +1,106 @@
+Objetivo + Dataset
+
+Este proyecto desarrolla un Análisis Exploratorio de Datos reproducible sobre un dataset de ventas de perfumería de lujo.
+El objetivo principal es entender cómo se construye el liderazgo comercial combinando precio, volumen y concentración geográfica.
+
+Elegí un dataset de perfumería porque he trabajado durante varios años en este sector colaborando con tres casas relevantes.
+Eso me permitió analizar los datos no solo desde un enfoque técnico, sino también estratégico, entendiendo conceptos como pricing power y posicionamiento.
+
+El dataset incluye variables como marca, precio, unidades vendidas, revenue, país y mes, lo que permite estudiar estructura de mercado y estacionalidad.
+
+⏱ 0:30 – 2:00
+Limpieza y transformaciones clave
+
+Durante la fase de limpieza encontré tres problemas principales:
+
+1- Columnas con símbolo “(€)”
+
+Esto generaba errores tipo KeyError al referenciar price y revenue.
+
+Lo solucioné normalizando nombres:
+
+df.columns = df.columns.str.strip().str.lower()
+df.columns = df.columns.str.replace("(€)", "", regex=False)
+
+2- Inconsistencias en revenue
+
+Detecté que algunos valores de revenue no coincidían con:
+
+price × units_sold
+
+Implementé una validación automática:
+
+calculated = df["price"] * df["units_sold"]
+df.loc[df["revenue"] != calculated, "revenue"] = calculated
+
+Esto garantiza coherencia matemática.
+
+3- Feature engineering
+
+Añadí tres variables:
+
+price_segment → Entry / Premium / Luxury
+
+revenue_per_unit → ticket medio real
+
+is_peak_month → meses estratégicos
+
+Esto permitió pasar de análisis descriptivo a análisis estructural.
+
+⏱ 2:00 – 3:30
+
+Visualizaciones + Insights
+
+Voy a destacar tres visualizaciones clave.
+
+1- Revenue por marca
+
+Este gráfico muestra que el liderazgo no depende solo del precio más alto, sino de la combinación entre volumen y posicionamiento.
+
+Insight:
+Algunas marcas dominan por volumen, otras por pricing power.
+
+2- Price vs Revenue (Scatter)
+
+Aquí observamos correlación positiva entre precio y revenue.
+
+Insight:
+En este mercado, el precio alto no penaliza necesariamente el ingreso total — puede reforzar posicionamiento.
+
+3- Heatmap país × marca
+
+Este gráfico muestra concentración geográfica clara.
+
+Insight:
+El revenue no está uniformemente distribuido; existen mercados estratégicos dominantes.
+
+⏱ 3:30 – 4:00
+
+ ## Conclusión + siguientes pasos
+
+
+En conclusión:
+
+El liderazgo se construye combinando volumen y posicionamiento.
+
+El segmento Luxury genera mayor revenue por unidad.
+
+Existe concentración geográfica relevante.
+
+El proyecto implementa un pipeline modular reproducible, separando I/O, limpieza, features y visualización.
+
+Como siguientes pasos, podría:
+
+Incorporar análisis temporal más profundo.
+
+Añadir métricas de margen.
+
+Aplicar modelos predictivos para forecast de ventas.
+
+Justificación de ausencia a la sesión de presentaciones
+
+No pude conectarme a la sesión de presentaciones debido a una circunstancia personal imprevista que me impidió asistir en el horario establecido.
+
+No obstante, el proyecto ha sido finalizado y entregado dentro del plazo indicado, cumpliendo todos los requisitos solicitados en la guía del entregable.
+
+Quedo a disposición para cualquier aclaración adicional o para defender el proyecto en otro momento si fuera necesario.
